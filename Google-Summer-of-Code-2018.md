@@ -27,3 +27,13 @@ Because of the changed behavior and implementation we do not only want to extrac
 * ✅ Implement a generic client library in Kotlin (See issue list)
 * ✅ Write unit tests covering the functionality of the library
 * ✅ Integrate new library into Focus/Klar for Android
+
+# Preparation
+
+To prepare for the project and understand the problem space for writing your project proposal you can  (but do not need to): 
+
+* Familiarize with Kinto and its API: http://docs.kinto-storage.org/en/stable/
+
+* Learn Kotlin and write code: https://kotlinlang.org/
+
+* Understand how to create, build and use an Android library: https://developer.android.com/studio/projects/android-library.html
