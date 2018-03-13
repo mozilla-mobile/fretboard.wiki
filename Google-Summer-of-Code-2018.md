@@ -37,3 +37,7 @@ To prepare for the project and understand the problem space for writing your pro
 * Learn Kotlin and write code: https://kotlinlang.org/
 
 * Understand how to create, build and use an Android library: https://developer.android.com/studio/projects/android-library.html
+
+# Questions?
+
+Ping me (sebastian) on IRC (irc.mozilla.org) or via mail skaspari@mozilla.com
